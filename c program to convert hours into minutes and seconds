@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main() {
+    int hours;
+    long long minutes;
+    long long seconds;
+   printf("--- Hour Converter ---\n");
+    printf("Enter the number of hours to convert: ");
+    if (scanf("%d", &hours) != 1 || hours < 0) {
+        printf("Invalid input. Please enter a non-negative whole number.\n");
+        return 1;
+    }
+    minutes = (long long)hours * 60;
+    seconds = (long long)hours * 3600;
+      printf("\nConversion Results:\n");
+    printf("\n");
+    printf("Input Hours: *%d*\n", hours);
+    printf("Equivalent Minutes: *%lld*\n", minutes);
+    printf("Equivalent Seconds: *%lld*\n", seconds);
+    printf("\n");
+       return 0;
+}
